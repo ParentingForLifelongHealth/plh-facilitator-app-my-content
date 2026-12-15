@@ -9,37 +9,37 @@
 | animated_slides | 1 |
 | apple_sign_in_button | 2 |
 | audio | 3 |
-| button | 138 |
+| button | 141 |
 | carousel | 2 |
 | combo_box | 7 |
-| data_items | 72 |
+| data_items | 73 |
 | date_time_picker | 4 |
 | debug_toggle | 1 |
 | display_grid | 2 |
-| display_group | 166 |
+| display_group | 176 |
 | google_sign_in_button | 3 |
-| image | 34 |
+| image | 37 |
 | items | 21 |
-| lottie_animation | 9 |
+| lottie_animation | 10 |
 | navigation_bar | 2 |
 | pdf | 1 |
-| plh_progress_bar | 4 |
+| plh_progress_bar | 8 |
 | qr_code | 2 |
 | radio_button_grid | 10 |
 | radio_list | 8 |
 | round_button | 44 |
 | select_text | 2 |
 | set_field | 4 |
-| set_variable | 843 |
-| simple_checkbox | 7 |
+| set_variable | 862 |
+| simple_checkbox | 9 |
 | task_card | 6 |
 | task_progress_bar | 3 |
-| template | 132 |
+| template | 137 |
 | test | 1 |
-| text | 264 |
+| text | 275 |
 | text_area | 5 |
 | text_box | 29 |
-| title | 67 |
+| title | 69 |
 | toggle_bar | 3 |
 | update_action_list | 2 |
 | video | 3 |
@@ -53,14 +53,14 @@
 | --- | --- |
 | add_data | 8 |
 | app_update | 1 |
-| asset_pack | 4 |
+| asset_pack | 6 |
 | auth | 4 |
 | copy | 1 |
-| emit: completed | 62 |
+| emit: completed | 66 |
 | emit: force_reload | 9 |
 | emit: force_reprocess | 22 |
 | emit: force_restart | 2 |
-| emit: server_sync | 22 |
+| emit: server_sync | 24 |
 | emit: set_language | 2 |
 | emit: uncompleted | 90 |
 | feedback | 24 |
@@ -74,12 +74,29 @@
 | reset_data | 3 |
 | save_to_device | 4 |
 | set_data | 43 |
-| set_field | 114 |
+| set_field | 120 |
 | set_item | 8 |
-| set_local | 69 |
+| set_local | 79 |
 | share | 4 |
 | toast | 5 |
 | user | 4 |
+</details>
+
+<details open>
+<summary><h2>Estimated App Size on Device</h2></summary>
+
+Estimated space the app takes up on an Android or iOS device.
+
+| item | download | on_device |
+| --- | --- | --- |
+| App code (estimate) | - | 16.2 MB |
+| App content (sheets and translations) | - | 2.9 MB |
+| Bundled assets | - | 13.5 MB |
+| Bundled assets: base | - | 8.2 MB |
+| Bundled assets: theme_default / my_ms | - | 5.3 MB |
+| Total | - | 32.5 MB |
+
+App code is a fixed estimate and excludes native Android and iOS code.
 </details>
 
 <details open>
@@ -182,7 +199,7 @@ Assets that have references within sheets but do not appear in app-data
 | --- | --- |
 | .png | 1 |
 | @data.pdf | 3 |
-| images/icons/bug.svg | 2 |
+| images/icons/bug.svg | 7 |
 | images/logos/app_logo.png | 1 |
 | images/logos/bird_white.svg | 1 |
 | images/logos/partners/plh_logomark.png | 1 |
@@ -270,7 +287,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 
 | type | subtype | total |
 | --- | --- | --- |
-| data_list |  | 38 |
+| data_list |  | 39 |
 | data_list | app_config_language_list | 1 |
 | data_list | generated | 1 |
 | data_list | legal_terms | 2 |
@@ -280,7 +297,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | global |  | 17 |
 | global | legal_terms | 2 |
 | global | onboarding | 2 |
-| template |  | 100 |
+| template |  | 104 |
 | template | generated | 66 |
 | template | legal_terms | 4 |
 </details>
