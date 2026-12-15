@@ -123,8 +123,8 @@
       "flow_subtype": "legal_terms",
       "_source": {
         "name": "1FjEfJJbV6wXaGaN_EW_MkRCdtNfeBSYE",
-        "path": "data/privacy policy MY.xlsx",
-        "url": "https://docs.google.com/spreadsheets/d/1Y6jsHrR__eVU6xrsJ1iGfJ2lnQzxgB3h6_YMyjWOS18"
+        "path": "data/deployment_data_my.xlsx",
+        "url": "https://docs.google.com/spreadsheets/d/1VGsxQU20BQ2jN1Xs8tLGwKwg3i95eq3aG5_vXpHwGvc"
       }
     },
     "terms_and_conditions": {
@@ -134,8 +134,8 @@
       "flow_subtype": "legal_terms",
       "_source": {
         "name": "1FjEfJJbV6wXaGaN_EW_MkRCdtNfeBSYE",
-        "path": "data/T&Cs MY.xlsx",
-        "url": "https://docs.google.com/spreadsheets/d/1Hpgbq05fd7oCh-RToLNRaQKRYSFsLmmU81wldm9CoyM"
+        "path": "data/deployment_data_my.xlsx",
+        "url": "https://docs.google.com/spreadsheets/d/1VGsxQU20BQ2jN1Xs8tLGwKwg3i95eq3aG5_vXpHwGvc"
       }
     },
     "launch_actions": {
