@@ -8,6 +8,9 @@ Testing: https://plh-facilitator-my-uat.web.app/
 
 Release: https://plh-facilitator-my1.web.app/
 
+## Privacy policy
+Hosted by IDEMS: [English](https://www.idems.international/apps-plh-facilitator-my-privacy-gb-en/) · [Malay](https://www.idems.international/apps-plh-facilitator-my-privacy-my-ms/)
+
 ## Syncing data updates
 Data can be syncd from corresponding google drive folders via the script
 ```
