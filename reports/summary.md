@@ -30,7 +30,7 @@
 | round_button | 44 |
 | select_text | 2 |
 | set_field | 4 |
-| set_variable | 865 |
+| set_variable | 882 |
 | simple_checkbox | 9 |
 | task_card | 6 |
 | task_progress_bar | 3 |
@@ -94,7 +94,7 @@ Estimated space the app takes up on an Android or iOS device.
 | Bundled assets | - | 13.5 MB |
 | Bundled assets: base | - | 8.2 MB |
 | Bundled assets: theme_default / my_ms | - | 5.3 MB |
-| Total | - | 32.5 MB |
+| Total | - | 32.6 MB |
 
 App code is a fixed estimate and excludes native Android and iOS code.
 </details>

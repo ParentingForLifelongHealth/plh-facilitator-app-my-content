@@ -449,12 +449,43 @@
       }
     },
     {
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "name": "set_variable_20",
+      "_nested_name": "set_variable_20"
+    },
+    {
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "name": "set_variable_21",
+      "_nested_name": "set_variable_21"
+    },
+    {
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "name": "set_variable_22",
+      "_nested_name": "set_variable_22"
+    },
+    {
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "name": "set_variable_23",
+      "_nested_name": "set_variable_23"
+    },
+    {
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "name": "set_variable_24",
+      "_nested_name": "set_variable_24"
+    },
+    {
       "type": "text",
       "name": "delivering_text",
       "value": "@global.delivering_text",
       "_translations": {
         "value": {}
       },
+      "exclude_from_translation": true,
       "_nested_name": "delivering_text",
       "_dynamicFields": {
         "value": [
@@ -521,6 +552,12 @@
       }
     },
     {
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "name": "set_variable_27",
+      "_nested_name": "set_variable_27"
+    },
+    {
       "type": "radio_list",
       "name": "delivering",
       "parameter_list": {
@@ -554,6 +591,7 @@
           "my_ms": true
         }
       },
+      "exclude_from_translation": true,
       "type": "set_variable",
       "_nested_name": "delivering_valid",
       "_dynamicFields": {
@@ -597,6 +635,7 @@
       "_translations": {
         "value": {}
       },
+      "exclude_from_translation": true,
       "_nested_name": "test_badge",
       "_dynamicFields": {
         "value": [
@@ -624,6 +663,18 @@
       }
     },
     {
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "name": "set_variable_31",
+      "_nested_name": "set_variable_31"
+    },
+    {
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "name": "set_variable_32",
+      "_nested_name": "set_variable_32"
+    },
+    {
       "name": "valid",
       "value": "@calc(!!@local.name_valid && !!@local.delivering_valid)",
       "_translations": {
@@ -631,6 +682,7 @@
           "my_ms": true
         }
       },
+      "exclude_from_translation": true,
       "type": "set_variable",
       "_nested_name": "valid",
       "_dynamicFields": {
@@ -668,6 +720,24 @@
       }
     },
     {
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "name": "set_variable_34",
+      "_nested_name": "set_variable_34"
+    },
+    {
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "name": "set_variable_35",
+      "_nested_name": "set_variable_35"
+    },
+    {
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "name": "set_variable_36",
+      "_nested_name": "set_variable_36"
+    },
+    {
       "type": "text",
       "value": "Group ID",
       "_translations": {
@@ -679,9 +749,9 @@
         "style": "emphasised"
       },
       "condition": "!!@fields.current_access_code",
-      "exclude_from_translation": false,
-      "name": "text_26",
-      "_nested_name": "text_26",
+      "exclude_from_translation": true,
+      "name": "text_37",
+      "_nested_name": "text_37",
       "_dynamicFields": {
         "condition": [
           {
@@ -701,6 +771,7 @@
     {
       "type": "display_group",
       "condition": "!!@fields.current_access_code",
+      "exclude_from_translation": true,
       "rows": [
         {
           "type": "text_box",
@@ -716,7 +787,7 @@
             "flex: 1"
           ],
           "exclude_from_translation": true,
-          "_nested_name": "display_group_27.access_code",
+          "_nested_name": "display_group_38.access_code",
           "_dynamicFields": {
             "value": [
               {
@@ -752,7 +823,7 @@
             "icon_src": "share-social-outline"
           },
           "exclude_from_translation": true,
-          "_nested_name": "display_group_27.share_button",
+          "_nested_name": "display_group_38.share_button",
           "_dynamicFields": {
             "action_list": {
               "0": {
@@ -785,8 +856,8 @@
           }
         }
       ],
-      "name": "display_group_27",
-      "_nested_name": "display_group_27",
+      "name": "display_group_38",
+      "_nested_name": "display_group_38",
       "_dynamicFields": {
         "condition": [
           {
@@ -808,8 +879,45 @@
       "name": "parent_list",
       "value": "parent_list",
       "exclude_from_translation": true,
-      "rows": [],
+      "rows": [
+        {
+          "exclude_from_translation": true,
+          "type": "set_variable",
+          "name": "set_variable_1",
+          "_nested_name": "parent_list.set_variable_1"
+        }
+      ],
       "_nested_name": "parent_list"
+    },
+    {
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "name": "set_variable_42",
+      "_nested_name": "set_variable_42"
+    },
+    {
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "name": "set_variable_43",
+      "_nested_name": "set_variable_43"
+    },
+    {
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "name": "set_variable_44",
+      "_nested_name": "set_variable_44"
+    },
+    {
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "name": "set_variable_45",
+      "_nested_name": "set_variable_45"
+    },
+    {
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "name": "set_variable_46",
+      "_nested_name": "set_variable_46"
     },
     {
       "type": "display_group",
@@ -909,7 +1017,7 @@
             "disabled": "!@local.valid"
           },
           "condition": "!!@fields.current_access_code",
-          "_nested_name": "display_group_31.save",
+          "_nested_name": "display_group_47.save",
           "_dynamicFields": {
             "action_list": {
               "0": {
@@ -1108,8 +1216,8 @@
           }
         }
       ],
-      "name": "display_group_31",
-      "_nested_name": "display_group_31",
+      "name": "display_group_47",
+      "_nested_name": "display_group_47",
       "_dynamicFields": {
         "condition": [
           {

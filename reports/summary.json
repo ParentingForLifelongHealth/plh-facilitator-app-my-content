@@ -111,7 +111,7 @@
       },
       {
         "type": "set_variable",
-        "count": 865
+        "count": 882
       },
       {
         "type": "simple_checkbox",
@@ -317,7 +317,7 @@
       {
         "item": "Total",
         "download": "-",
-        "on_device": "32.5 MB"
+        "on_device": "32.6 MB"
       }
     ]
   },

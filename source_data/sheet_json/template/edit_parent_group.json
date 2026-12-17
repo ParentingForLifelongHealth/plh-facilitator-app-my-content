@@ -112,13 +112,32 @@
       "exclude_from_translation": true
     },
     {
+      "exclude_from_translation": true
+    },
+    {
+      "exclude_from_translation": true
+    },
+    {
+      "exclude_from_translation": true
+    },
+    {
+      "exclude_from_translation": true
+    },
+    {
+      "exclude_from_translation": true
+    },
+    {
       "type": "text",
       "name": "delivering_text",
-      "value": "@global.delivering_text"
+      "value": "@global.delivering_text",
+      "exclude_from_translation": true
     },
     {
       "name": "answer_list_delivering",
       "value": "name: false | text: @global.delivering_yes;\nname: Test | text: @global.delivering_no;",
+      "exclude_from_translation": true
+    },
+    {
       "exclude_from_translation": true
     },
     {
@@ -129,27 +148,46 @@
     },
     {
       "name": "delivering_valid",
-      "value": "@calc(!!@local.delivering || @local.delivering == false)"
+      "value": "@calc(!!@local.delivering || @local.delivering == false)",
+      "exclude_from_translation": true
     },
     {
       "type": "set_variable",
       "name": "test_badge",
-      "value": "@calc(@local.delivering || \"\")"
+      "value": "@calc(@local.delivering || \"\")",
+      "exclude_from_translation": true
+    },
+    {
+      "exclude_from_translation": true
+    },
+    {
+      "exclude_from_translation": true
     },
     {
       "name": "valid",
-      "value": "@calc(!!@local.name_valid && !!@local.delivering_valid)"
+      "value": "@calc(!!@local.name_valid && !!@local.delivering_valid)",
+      "exclude_from_translation": true
+    },
+    {
+      "exclude_from_translation": true
+    },
+    {
+      "exclude_from_translation": true
+    },
+    {
+      "exclude_from_translation": true
     },
     {
       "type": "text",
       "value": "Group ID",
       "parameter_list": "style: emphasised",
       "condition": "!!@fields.current_access_code",
-      "exclude_from_translation": false
+      "exclude_from_translation": true
     },
     {
       "type": "begin_display_group",
-      "condition": "!!@fields.current_access_code"
+      "condition": "!!@fields.current_access_code",
+      "exclude_from_translation": true
     },
     {
       "type": "text_box",
@@ -167,7 +205,8 @@
       "exclude_from_translation": true
     },
     {
-      "type": "end_display_group"
+      "type": "end_display_group",
+      "exclude_from_translation": true
     },
     {
       "type": "begin_template",
@@ -176,7 +215,25 @@
       "exclude_from_translation": true
     },
     {
+      "exclude_from_translation": true
+    },
+    {
       "type": "end_template",
+      "exclude_from_translation": true
+    },
+    {
+      "exclude_from_translation": true
+    },
+    {
+      "exclude_from_translation": true
+    },
+    {
+      "exclude_from_translation": true
+    },
+    {
+      "exclude_from_translation": true
+    },
+    {
       "exclude_from_translation": true
     },
     {
