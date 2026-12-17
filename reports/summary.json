@@ -27,7 +27,7 @@
       },
       {
         "type": "button",
-        "count": 132
+        "count": 144
       },
       {
         "type": "carousel",
@@ -39,7 +39,7 @@
       },
       {
         "type": "data_items",
-        "count": 69
+        "count": 73
       },
       {
         "type": "date_time_picker",
@@ -55,7 +55,7 @@
       },
       {
         "type": "display_group",
-        "count": 156
+        "count": 177
       },
       {
         "type": "google_sign_in_button",
@@ -63,7 +63,7 @@
       },
       {
         "type": "image",
-        "count": 31
+        "count": 37
       },
       {
         "type": "items",
@@ -71,7 +71,7 @@
       },
       {
         "type": "lottie_animation",
-        "count": 8
+        "count": 11
       },
       {
         "type": "navigation_bar",
@@ -80,6 +80,10 @@
       {
         "type": "pdf",
         "count": 1
+      },
+      {
+        "type": "plh_progress_bar",
+        "count": 8
       },
       {
         "type": "qr_code",
@@ -107,11 +111,11 @@
       },
       {
         "type": "set_variable",
-        "count": 838
+        "count": 862
       },
       {
         "type": "simple_checkbox",
-        "count": 7
+        "count": 9
       },
       {
         "type": "task_card",
@@ -123,7 +127,7 @@
       },
       {
         "type": "template",
-        "count": 130
+        "count": 137
       },
       {
         "type": "test",
@@ -131,7 +135,7 @@
       },
       {
         "type": "text",
-        "count": 250
+        "count": 279
       },
       {
         "type": "text_area",
@@ -143,7 +147,7 @@
       },
       {
         "type": "title",
-        "count": 62
+        "count": 70
       },
       {
         "type": "toggle_bar",
@@ -174,6 +178,10 @@
         "count": 1
       },
       {
+        "type": "asset_pack",
+        "count": 6
+      },
+      {
         "type": "auth",
         "count": 4
       },
@@ -183,7 +191,7 @@
       },
       {
         "type": "emit: completed",
-        "count": 60
+        "count": 67
       },
       {
         "type": "emit: force_reload",
@@ -199,7 +207,7 @@
       },
       {
         "type": "emit: server_sync",
-        "count": 22
+        "count": 24
       },
       {
         "type": "emit: set_language",
@@ -235,7 +243,7 @@
       },
       {
         "type": "pop_up",
-        "count": 21
+        "count": 23
       },
       {
         "type": "reset_app",
@@ -251,11 +259,11 @@
       },
       {
         "type": "set_data",
-        "count": 39
+        "count": 43
       },
       {
         "type": "set_field",
-        "count": 112
+        "count": 124
       },
       {
         "type": "set_item",
@@ -263,7 +271,7 @@
       },
       {
         "type": "set_local",
-        "count": 67
+        "count": 79
       },
       {
         "type": "share",
@@ -279,12 +287,46 @@
       }
     ]
   },
+  "app_size_on_device": {
+    "data": [
+      {
+        "item": "App code (estimate)",
+        "download": "-",
+        "on_device": "16.2 MB"
+      },
+      {
+        "item": "App content (sheets and translations)",
+        "download": "-",
+        "on_device": "2.9 MB"
+      },
+      {
+        "item": "Bundled assets",
+        "download": "-",
+        "on_device": "13.5 MB"
+      },
+      {
+        "item": "Bundled assets: base",
+        "download": "-",
+        "on_device": "8.2 MB"
+      },
+      {
+        "item": "Bundled assets: theme_default / my_ms",
+        "download": "-",
+        "on_device": "5.3 MB"
+      },
+      {
+        "item": "Total",
+        "download": "-",
+        "on_device": "32.5 MB"
+      }
+    ]
+  },
   "assets_size": {
     "data": [
       {
         "assets": "total",
-        "KB": "1153 KB",
-        "MB": "1.2 MB"
+        "KB": "6336 KB",
+        "MB": "6.3 MB"
       },
       {
         "assets": "unused",
@@ -597,6 +639,16 @@
         "missing": true
       },
       {
+        "path": "@data.pdf",
+        "count": 3,
+        "missing": true
+      },
+      {
+        "path": "images/icons/bug.svg",
+        "count": 7,
+        "missing": true
+      },
+      {
         "path": "images/logos/app_logo.png",
         "count": 1,
         "missing": true
@@ -607,13 +659,8 @@
         "missing": true
       },
       {
-        "path": "images/logos/plh_logomark.png",
+        "path": "images/logos/partners/plh_logomark.png",
         "count": 1,
-        "missing": true
-      },
-      {
-        "path": "lottie/facink_splash.json",
-        "count": 3,
         "missing": true
       }
     ]
@@ -939,6 +986,26 @@
         "path": "images/week_4_final_chat_sessions.svg",
         "count": 3,
         "size_kb": 116
+      },
+      {
+        "path": "lottie/facink_splash.json",
+        "count": 3,
+        "size_kb": 23.6
+      },
+      {
+        "path": "pdf/companion.pdf",
+        "count": 1,
+        "size_kb": 702.7
+      },
+      {
+        "path": "pdf/onboarding.pdf",
+        "count": 1,
+        "size_kb": 1373.7
+      },
+      {
+        "path": "pdf/overview.pdf",
+        "count": 1,
+        "size_kb": 3082.8
       }
     ]
   },
@@ -947,7 +1014,7 @@
       {
         "type": "data_list",
         "subtype": null,
-        "total": 37
+        "total": 39
       },
       {
         "type": "data_list",
@@ -997,7 +1064,7 @@
       {
         "type": "template",
         "subtype": null,
-        "total": 99
+        "total": 105
       },
       {
         "type": "template",

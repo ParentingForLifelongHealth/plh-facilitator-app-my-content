@@ -154,6 +154,27 @@
           "my_ms": true
         }
       }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_version",
+      "value": 20261215
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_last_updated",
+      "value": "15 December 2026",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_update_text",
+      "value": "The policy now explains what we receive when you sign in and how we use it.\n\n**What you should know:**\n- We receive your name, your email address (or Apple's private relay address), your profile picture if you have one, and a unique account ID. We never receive your Google or Apple password.\n- We use this to create your account, keep it secure and link your groups and session reports to you.\n- You need a Google or Apple account to use the app.",
+      "_translations": {
+        "value": {}
+      }
     }
   ],
   "_source": {

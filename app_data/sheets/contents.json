@@ -92,6 +92,15 @@
         "url": "https://docs.google.com/spreadsheets/d/1S1sohrbkid27Ius5-2L940AwssCKZReK0XQq-h5wfkQ"
       }
     },
+    "download_problems_data": {
+      "flow_type": "data_list",
+      "flow_name": "download_problems_data",
+      "_source": {
+        "name": "1XBq4iGIZHEwzwPk3xbHDAm9WCesjR7kR",
+        "path": "PLH onboarding.xlsx",
+        "url": "https://docs.google.com/spreadsheets/d/1LUIu_aqkzYjyUq0ecQEmWJa62CEvQ4E2L4Fkz_94ydw"
+      }
+    },
     "feedback_data": {
       "flow_type": "data_list",
       "flow_name": "feedback_data",
@@ -123,8 +132,8 @@
       "flow_subtype": "legal_terms",
       "_source": {
         "name": "1FjEfJJbV6wXaGaN_EW_MkRCdtNfeBSYE",
-        "path": "data/privacy policy MY.xlsx",
-        "url": "https://docs.google.com/spreadsheets/d/1Y6jsHrR__eVU6xrsJ1iGfJ2lnQzxgB3h6_YMyjWOS18"
+        "path": "data/deployment_data_my.xlsx",
+        "url": "https://docs.google.com/spreadsheets/d/1VGsxQU20BQ2jN1Xs8tLGwKwg3i95eq3aG5_vXpHwGvc"
       }
     },
     "terms_and_conditions": {
@@ -134,8 +143,8 @@
       "flow_subtype": "legal_terms",
       "_source": {
         "name": "1FjEfJJbV6wXaGaN_EW_MkRCdtNfeBSYE",
-        "path": "data/T&Cs MY.xlsx",
-        "url": "https://docs.google.com/spreadsheets/d/1Hpgbq05fd7oCh-RToLNRaQKRYSFsLmmU81wldm9CoyM"
+        "path": "data/deployment_data_my.xlsx",
+        "url": "https://docs.google.com/spreadsheets/d/1VGsxQU20BQ2jN1Xs8tLGwKwg3i95eq3aG5_vXpHwGvc"
       }
     },
     "launch_actions": {
@@ -272,6 +281,21 @@
         "name": "1Jo1-q7KOE4gC2XRKEMcU9bXnrwB5oCRC",
         "path": "data/navigation_data.xlsx",
         "url": "https://docs.google.com/spreadsheets/d/1vat8BjZuJcemMfVWpJCLJoYcSyODUpIA0wawajIEQpU"
+      }
+    },
+    "onboarding_progress_bars": {
+      "flow_type": "data_list",
+      "flow_name": "onboarding_progress_bars",
+      "data_list_name": "onboarding_settings_progress_bars",
+      "_source": {
+        "name": "1XBq4iGIZHEwzwPk3xbHDAm9WCesjR7kR",
+        "path": "PLH onboarding.xlsx",
+        "url": "https://docs.google.com/spreadsheets/d/1LUIu_aqkzYjyUq0ecQEmWJa62CEvQ4E2L4Fkz_94ydw"
+      },
+      "_metadata": {
+        "timespan": {
+          "type": "number"
+        }
       }
     },
     "onboarding_settings_pages": {
@@ -1997,6 +2021,15 @@
         "url": "https://docs.google.com/spreadsheets/d/1YT6gJ821AvbECfPPLkhQIzG2RtQ8QpZ4vFzCL-vevEU"
       }
     },
+    "legal_update": {
+      "flow_type": "template",
+      "flow_name": "legal_update",
+      "_source": {
+        "name": "1XBq4iGIZHEwzwPk3xbHDAm9WCesjR7kR",
+        "path": "PLH onboarding.xlsx",
+        "url": "https://docs.google.com/spreadsheets/d/1LUIu_aqkzYjyUq0ecQEmWJa62CEvQ4E2L4Fkz_94ydw"
+      }
+    },
     "library": {
       "flow_type": "template",
       "flow_name": "library",
@@ -2122,6 +2155,24 @@
         "url": "https://docs.google.com/spreadsheets/d/1GOfcKDiotCs-DC3suAjGw-kmcAOHzqoz-_wEVoW0KDs"
       }
     },
+    "onboarding_data_consent": {
+      "flow_type": "template",
+      "flow_name": "onboarding_data_consent",
+      "_source": {
+        "name": "1XBq4iGIZHEwzwPk3xbHDAm9WCesjR7kR",
+        "path": "PLH onboarding.xlsx",
+        "url": "https://docs.google.com/spreadsheets/d/1LUIu_aqkzYjyUq0ecQEmWJa62CEvQ4E2L4Fkz_94ydw"
+      }
+    },
+    "onboarding_download_problem": {
+      "flow_type": "template",
+      "flow_name": "onboarding_download_problem",
+      "_source": {
+        "name": "1XBq4iGIZHEwzwPk3xbHDAm9WCesjR7kR",
+        "path": "PLH onboarding.xlsx",
+        "url": "https://docs.google.com/spreadsheets/d/1LUIu_aqkzYjyUq0ecQEmWJa62CEvQ4E2L4Fkz_94ydw"
+      }
+    },
     "onboarding_footer": {
       "flow_type": "template",
       "flow_name": "onboarding_footer",
@@ -2143,6 +2194,24 @@
     "onboarding_language_select": {
       "flow_type": "template",
       "flow_name": "onboarding_language_select",
+      "_source": {
+        "name": "1XBq4iGIZHEwzwPk3xbHDAm9WCesjR7kR",
+        "path": "PLH onboarding.xlsx",
+        "url": "https://docs.google.com/spreadsheets/d/1LUIu_aqkzYjyUq0ecQEmWJa62CEvQ4E2L4Fkz_94ydw"
+      }
+    },
+    "onboarding_loading": {
+      "flow_type": "template",
+      "flow_name": "onboarding_loading",
+      "_source": {
+        "name": "1XBq4iGIZHEwzwPk3xbHDAm9WCesjR7kR",
+        "path": "PLH onboarding.xlsx",
+        "url": "https://docs.google.com/spreadsheets/d/1LUIu_aqkzYjyUq0ecQEmWJa62CEvQ4E2L4Fkz_94ydw"
+      }
+    },
+    "onboarding_remote_assets": {
+      "flow_type": "template",
+      "flow_name": "onboarding_remote_assets",
       "_source": {
         "name": "1XBq4iGIZHEwzwPk3xbHDAm9WCesjR7kR",
         "path": "PLH onboarding.xlsx",
@@ -2224,6 +2293,15 @@
     "onboarding_splash_slide": {
       "flow_type": "template",
       "flow_name": "onboarding_splash_slide",
+      "_source": {
+        "name": "1XBq4iGIZHEwzwPk3xbHDAm9WCesjR7kR",
+        "path": "PLH onboarding.xlsx",
+        "url": "https://docs.google.com/spreadsheets/d/1LUIu_aqkzYjyUq0ecQEmWJa62CEvQ4E2L4Fkz_94ydw"
+      }
+    },
+    "onboarding_success": {
+      "flow_type": "template",
+      "flow_name": "onboarding_success",
       "_source": {
         "name": "1XBq4iGIZHEwzwPk3xbHDAm9WCesjR7kR",
         "path": "PLH onboarding.xlsx",
