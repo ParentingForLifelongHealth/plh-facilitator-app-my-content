@@ -5,19 +5,23 @@
   "rows": [
     {
       "name": "name",
-      "value": "test"
+      "value": "test",
+      "exclude_from_translation": true
     },
     {
       "name": "text",
-      "value": "test"
+      "value": "test",
+      "exclude_from_translation": true
     },
     {
       "name": "completed_field",
-      "value": "completed_@local.name"
+      "value": "completed_@local.name",
+      "exclude_from_translation": true
     },
     {
       "name": "pages_field",
-      "value": "pages_@local.name"
+      "value": "pages_@local.name",
+      "exclude_from_translation": true
     },
     {
       "type": "button",

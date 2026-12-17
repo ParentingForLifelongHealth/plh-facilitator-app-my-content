@@ -122,6 +122,9 @@
       "exclude_from_translation": true
     },
     {
+      "exclude_from_translation": true
+    },
+    {
       "type": "radio_list",
       "name": "delivering",
       "parameter_list": "answer_list: @local.answer_list_delivering;\n",
@@ -129,16 +132,25 @@
     },
     {
       "name": "delivering_valid",
-      "value": "@calc(!!@local.delivering || @local.delivering == false)"
+      "value": "@calc(!!@local.delivering || @local.delivering == false)",
+      "exclude_from_translation": true
     },
     {
       "type": "set_variable",
       "name": "test_badge",
-      "value": "@calc(@local.delivering || \"\")"
+      "value": "@calc(@local.delivering || \"\")",
+      "exclude_from_translation": true
+    },
+    {
+      "exclude_from_translation": true
+    },
+    {
+      "exclude_from_translation": true
     },
     {
       "name": "valid",
-      "value": "@calc(!!@local.name_valid && !!@local.delivering_valid)"
+      "value": "@calc(!!@local.name_valid && !!@local.delivering_valid)",
+      "exclude_from_translation": true
     },
     {
       "type": "begin_display_group",
