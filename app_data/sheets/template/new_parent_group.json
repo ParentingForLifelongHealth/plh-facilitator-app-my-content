@@ -521,6 +521,12 @@
       }
     },
     {
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "name": "set_variable_22",
+      "_nested_name": "set_variable_22"
+    },
+    {
       "type": "radio_list",
       "name": "delivering",
       "parameter_list": {
@@ -554,6 +560,7 @@
           "my_ms": true
         }
       },
+      "exclude_from_translation": true,
       "type": "set_variable",
       "_nested_name": "delivering_valid",
       "_dynamicFields": {
@@ -597,6 +604,7 @@
       "_translations": {
         "value": {}
       },
+      "exclude_from_translation": true,
       "_nested_name": "test_badge",
       "_dynamicFields": {
         "value": [
@@ -624,6 +632,18 @@
       }
     },
     {
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "name": "set_variable_26",
+      "_nested_name": "set_variable_26"
+    },
+    {
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "name": "set_variable_27",
+      "_nested_name": "set_variable_27"
+    },
+    {
       "name": "valid",
       "value": "@calc(!!@local.name_valid && !!@local.delivering_valid)",
       "_translations": {
@@ -631,6 +651,7 @@
           "my_ms": true
         }
       },
+      "exclude_from_translation": true,
       "type": "set_variable",
       "_nested_name": "valid",
       "_dynamicFields": {
@@ -742,7 +763,7 @@
             "disabled": "!@local.valid"
           },
           "condition": "!!@fields.current_access_code",
-          "_nested_name": "display_group_26.save",
+          "_nested_name": "display_group_29.save",
           "_dynamicFields": {
             "action_list": {
               "0": {
@@ -993,7 +1014,7 @@
             "disabled": "!@local.valid"
           },
           "condition": "!@fields.current_access_code",
-          "_nested_name": "display_group_26.access_code_and_save",
+          "_nested_name": "display_group_29.access_code_and_save",
           "_dynamicFields": {
             "action_list": {
               "0": {
@@ -1190,8 +1211,8 @@
           }
         }
       ],
-      "name": "display_group_26",
-      "_nested_name": "display_group_26",
+      "name": "display_group_29",
+      "_nested_name": "display_group_29",
       "_dynamicFields": {
         "condition": [
           {
